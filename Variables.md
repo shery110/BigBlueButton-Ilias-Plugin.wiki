@@ -1,4 +1,4 @@
-
+<img src="https://user-images.githubusercontent.com/17682891/116084276-e8c17180-a69d-11eb-8987-2f4611381d6b.png" width="200"><br/>
 - now hit the configure link and enter your
 	- public and private server URL : {PROTOCOL}://{SERVER_ADDRESS}{:PORT}/{BBB_SUBPATH}/. Where
 		- {PROTOCOL}: http or https
