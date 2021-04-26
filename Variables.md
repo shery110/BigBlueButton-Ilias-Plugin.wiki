@@ -1,0 +1,4 @@
+- now hit the `configure` link and enter your 
+    - public/private URL
+    - public/private port 
+    - BBB security salt
