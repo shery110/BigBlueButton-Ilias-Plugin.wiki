@@ -1,4 +1,4 @@
-# Installation
+
 
 On your ILIAS Server:
 - copy the content of this folder into `<ILIAS_directory>/Customizing/global/plugins/Services/Repository/RepositoryObject/BigBlueButton`
