@@ -1,6 +1,6 @@
 On your ILIAS Server:
 
-**Note:** it is assumed that you are already in ILIAS web root directory
+**Note:** First navigate to the root directory
 
 * `mkdir -p Customizing/global/plugins/Services/Repository/RepositoryObject`
 * `cd Customizing/global/plugins/Services/Repository/RepositoryObject`
