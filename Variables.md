@@ -7,4 +7,4 @@
 		- {BBB_SUBPATH}: The subpath of BBB Server. Eg.: /bigbluebutton/
 		- E.g: https://my.bbb-server.com:9003/bigbluebutton
 	- BBB security salt
-<img src ="https://user-images.githubusercontent.com/17682891/116085682-59b55900-a69f-11eb-8a2d-e73514507eba.png" width="700"/> 
+<img src ="https://user-images.githubusercontent.com/17682891/116088943-a3537300-a6a2-11eb-82f7-61f3753f7f69.png" width="700"/> 
