@@ -1,6 +1,7 @@
 
-- Go to configuration form by selecting configure option from plugin action menu
+- Go to plugin configuration form by selecting configure option from plugin action menu
 <br/><img src="https://user-images.githubusercontent.com/17682891/116084276-e8c17180-a69d-11eb-8987-2f4611381d6b.png" width="200"><br/>
+- Now enter the following information to link the BigBlueButton server with Ilias installation
 	- public and private server URL : {PROTOCOL}://{SERVER_ADDRESS}{:PORT}/{BBB_SUBPATH}/. Where
 		- {PROTOCOL}: http or https
 		- {SERVER_ADDRESS}: The Server adress
