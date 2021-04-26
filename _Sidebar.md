@@ -1,2 +1,3 @@
 Installation
+[Deinstall](https://github.com/shery110/BigBlueButton-Ilias-Plugin/wiki/De-Install)
 
