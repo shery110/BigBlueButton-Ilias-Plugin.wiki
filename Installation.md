@@ -1,11 +1,12 @@
-
-
 On your ILIAS Server:
-- copy the content of this folder into `<ILIAS_directory>/Customizing/global/plugins/Services/Repository/RepositoryObject/BigBlueButton`
-- log in to ILIAS as `administrator` and go to the administration page
-- select `Modules, Services and Plugins` in the menu on the right
-- hits the `Services` tab and ILIAS will show a service list
-- look for the `Repository` and hit the `Show Details` link that is located next to the title
-- look for the BigBlueButton plugin on the table and hit the `update` link
-- when ILIAS has updated the plugin, hit the `activate` link that will appear instead of the `update` link
 
+Note: it is assumed that you'already in ILIAS web root directory
+
+mkdir -p Customizing/global/plugins/Services/Repository/RepositoryObject
+cd Customizing/global/plugins/Services/Repository/RepositoryObject
+git clone https://github.com/Minervis-GmbH/BigBlueButton-Ilias-Plugin.git BigBlueButton/
+cd BigBlueButton
+log in to ILIAS as administrator and go to the administration page
+select Plugins in the menu on the right (for ILIAS6.x go to Administration>Extending ILIAS>Plugins)
+look for BigBlueButton from the table of plugins and click a drop down button
+install and activate
