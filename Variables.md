@@ -1,5 +1,5 @@
 ![](/images/pl_dd_menu.png)
-[/images/pl_dd_menu.png]
+
 - now hit the configure link and enter your
 	- public and private server URL : {PROTOCOL}://{SERVER_ADDRESS}{:PORT}/{BBB_SUBPATH}/. Where
 		- {PROTOCOL}: http or https
