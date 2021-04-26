@@ -8,8 +8,4 @@ On your ILIAS Server:
 - look for the `Repository` and hit the `Show Details` link that is located next to the title
 - look for the BigBlueButton plugin on the table and hit the `update` link
 - when ILIAS has updated the plugin, hit the `activate` link that will appear instead of the `update` link
-- now hit the `configure` link and enter your 
-    - public/private URL
-    - public/private port 
-    - BBB security salt
-- finally you can create "Bigbluebutton" Virtual Classrooms as regular repository object
+
