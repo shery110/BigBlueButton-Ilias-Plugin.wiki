@@ -2,4 +2,4 @@ This plugin integrates the video conferencing feature for e-learning. It is base
 
 Following picture gives a brief overview of how this plugin works internally
 <br/>
-<img height="400" alt="bbb_ilias_overview" src="https://user-images.githubusercontent.com/17682891/116842277-45f87e00-abdc-11eb-90d2-1fdb7502f32d.png"> 
+<img height="400" width="800" alt="bbb_ilias_overview" src="https://user-images.githubusercontent.com/17682891/116842277-45f87e00-abdc-11eb-90d2-1fdb7502f32d.png"> 
