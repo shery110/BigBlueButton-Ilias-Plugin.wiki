@@ -1,7 +1,8 @@
 #### Getting Started
 * [Home](https://github.com/shery110/BigBlueButton-Ilias-Plugin/wiki)
-* [Install](https://github.com/shery110/BigBlueButton-Ilias-Plugin/wiki/Installation)
 * [Overview of plugin](https://github.com/shery110/BigBlueButton-Ilias-Plugin/wiki/Basic-Description)
+* [Install](https://github.com/shery110/BigBlueButton-Ilias-Plugin/wiki/Installation)
+
 
 
 #### Configuration
