@@ -6,7 +6,7 @@
 
 
 #### Configuration
-* [Configuring](https://github.com/shery110/BigBlueButton-Ilias-Plugin/wiki/Variables)
+* [Configuring](https://github.com/shery110/BigBlueButton-Ilias-Plugin/wiki/Configuring)
 
 #### Authentication
 * [How it works?](https://github.com/shery110/BigBlueButton-Ilias-Plugin/wiki/Authentication)
