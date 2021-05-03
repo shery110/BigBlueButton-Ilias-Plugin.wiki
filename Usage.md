@@ -1,4 +1,4 @@
-To use the feature of this plugin, **BigBlueButton** object needs to be created, which is done by creating an item of this plugin inside home or any desired repository.  
+To use the features of this plugin, **BigBlueButton** object needs to be created, which is done by creating an item of this plugin inside home or any desired repository.  
 
 
 - Go to your desired repository.
