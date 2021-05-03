@@ -12,6 +12,6 @@ To use the features of this plugin, **BigBlueButton** object needs to be created
 <br/>
 <img width="700" alt="creation_form" src="https://user-images.githubusercontent.com/17682891/116843119-3f1f3a80-abdf-11eb-92be-41c2fb7d51cc.png">
 <br/>
-- Lastly, users will be directed to properties form of the **BigBlueButton**, where they can set its status to online(ready for use) and assign a welcome text(it will be shown in Virtual class room).
+- Lastly, users will be directed to properties form of the **BigBlueButton** , where they can set its status to online(ready for use) and assign a welcome text(it will be shown in Virtual class room).
 </br>
 <img width="700" alt="edit_properties" src="https://user-images.githubusercontent.com/17682891/116843052-02ebda00-abdf-11eb-913c-a7a1aa3eff33.png">
