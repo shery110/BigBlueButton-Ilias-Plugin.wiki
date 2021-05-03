@@ -2,7 +2,7 @@
 * [Home](https://github.com/shery110/BigBlueButton-Ilias-Plugin/wiki)
 * [Overview](https://github.com/shery110/BigBlueButton-Ilias-Plugin/wiki/Overview)
 * [Install](https://github.com/shery110/BigBlueButton-Ilias-Plugin/wiki/Installation)
-
+* [Usage](https://github.com/shery110/BigBlueButton-Ilias-Plugin/wiki/Usage)
 
 
 #### Configuration
